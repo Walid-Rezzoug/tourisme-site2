@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tlemcen - Patrimoine, Histoire et Nature | Projet Académique</title>
+    <meta name="description"
+        content="Analyse et valorisation du potentiel touristique de Tlemcen. Découvrez le patrimoine culturel, historique et naturel d'une ville historique algérienne d'exception.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Leaflet CSS for OSM -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+</head>
+
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">Tlemcen</a>
+            <ul class="nav-links">
+                <li><a href="#about">Présentation</a></li>
+                <li><a href="#heritage-cultural">Patrimoine</a></li>
+                <li><a href="#swot">Analyse</a></li>
+                <li><a href="#history">Histoire</a></li>
+                <li><a href="#mobility">Accès</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="hero"
+        style="background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('image/Vue_sur_Tlemcen_depuis_les_hauteurs_de_Lalla_Setti.jpg'); background-size: cover; background-position: center; background-attachment: fixed;">
+        <div class="hero-content">
+            <h1>Tlemcen – Patrimoine, Histoire et Nature</h1>
+            <p>Analyse et valorisation du potentiel touristique d’une ville historique algérienne.</p>
+            <a href="#heritage-cultural" class="cta-button">Explorer le patrimoine</a>
+        </div>
+    </header>
+
+    <section id="about" class="container">
+        <div class="section-header">
+            <h2>Situation & Présentation</h2>
+        </div>
+        <div style="display: flex; gap: 40px; align-items: center; flex-wrap: wrap;">
+            <div style="flex: 1; min-width: 300px;">
+                <p>Située au nord-ouest de l'Algérie, Tlemcen, surnommée la « perle du Maghreb », est un joyau
+                    d’architecture hispano-mauresque. Capitale historique de la dynastie des Zianides, elle occupe une
+                    position stratégique entre les plaines fertiles et les montagnes de l'Atlas Tellien.</p>
+                <br>
+                <p>Son rôle culturel national est primordial, ayant été désignée "Capitale de la culture islamique" en
+                    2011. Aujourd'hui, elle représente un pôle touristique majeur où l'histoire se mêle à une nature
+                    luxuriante.</p>
+            </div>
+            <div style="flex: 1; min-width: 300px;">
+                <img src="image/Vue_sur_Tlemcen_depuis_les_hauteurs_de_Lalla_Setti.jpg" alt="Vue panoramique de Tlemcen"
+                    style="border-radius: 15px; box-shadow: var(--shadow-md);">
+            </div>
+        </div>
+    </section>
+
+    <section id="heritage-cultural" style="background-color: var(--color-sand);">
+        <div class="container">
+            <div class="section-header">
+                <h2>Patrimoine Culturel et Historique</h2>
+                <p>Des monuments séculaires témoins de la grandeur zianide et almoravide.</p>
+            </div>
+            <div class="card-grid">
+                <div class="card">
+                    <div class="card-img" style="background-image: url('image/Sidi_Boumediene_Mosque.jpg');">
+                    </div>
+                    <div class="card-content">
+                        <span class="badge">Monument Historique</span>
+                        <h3>Grande Mosquée</h3>
+                        <p>L'un des plus anciens monuments de la ville (XIIe siècle), chef-d'œuvre de l'architecture
+                            almoravide avec un minaret majestueux.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img" style="background-image: url('image/Palais_machouar.jpg');">
+                    </div>
+                    <div class="card-content">
+                        <span class="badge">Architecture Royale</span>
+                        <h3>Palais El Mechouar</h3>
+                        <p>Ancienne citadelle royale des Zianides, restaurée pour refléter le faste des cours médiévales
+                            de
+                            Tlemcen.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img" style="background-image: url('image/Sidi_Boumediene_Mosque.jpg');">
+                    </div>
+                    <div class="card-content">
+                        <span class="badge">Patrimoine Spirituel</span>
+                        <h3>Complexe Sidi Boumediene</h3>
+                        <p>Lieu de pèlerinage et de savoir, abritant la mosquée et le tombeau du saint patron de la
+                            ville.
+                        </p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img"
+                        style="background-image: url('image/99425216_3983908004984425_8449796509280501760_n.jpg');">
+                    </div>
+                    <div class="card-content">
+                        <span class="badge">Site Archéologique</span>
+                        <h3>Mansourah</h3>
+                        <p>Vestiges d'une ville-citadelle mérinide, célèbre pour son minaret de 38 mètres qui domine la
+                            plaine.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="heritage-natural">
+        <div class="container">
+            <div class="section-header">
+                <h2>Patrimoine Naturel & Écotourisme</h2>
+                <p>Une biodiversité exceptionnelle au service d'un tourisme durable.</p>
+            </div>
+            <div class="card-grid">
+                <div class="card">
+                    <div class="card-img" style="background-image: url('image/img-11-small480.jpg');">
+                    </div>
+                    <div class="card-content">
+                        <h3>Cascades d’El Ourit</h3>
+                        <p>Entourées de falaises impressionnantes, ces cascades sont le lieu privilégié de détente des
+                            habitants et touristes.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img" style="background-image: url('image/img-9-small480.jpg');">
+                    </div>
+                    <div class="card-content">
+                        <h3>Parc National de Tlemcen</h3>
+                        <p>Vaste zone protégée offrant des sentiers de randonnée et une faune/flore préservée sur le
+                            plateau de Lalla Setti.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img"
+                        style="background-image: url('image/60415990_2264934380217046_7423724845126385664_n.jpg');">
+                    </div>
+                    <div class="card-content">
+                        <h3>Grottes de Beni Add</h3>
+                        <p>Splendeurs géologiques situées à 1100m d'altitude, comptant parmi les plus belles grottes au
+                            monde.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="positioning" style="background-color: var(--color-sand-dark);">
+        <div class="container">
+            <div class="section-header">
+                <h2>Analyse du Positionnement</h2>
+                <p>Position stratégique et attractivité de la destination.</p>
+            </div>
+            <div class="chart-container">
+                <h3>Répartition du potentiel touristique (Estimation)</h3>
+                <div class="bar-chart" id="position-chart">
+                    <div class="bar" style="height: 90%" data-value="Patrimoine Historique"></div>
+                    <div class="bar" style="height: 75%" data-value="Tourisme Naturel"></div>
+                    <div class="bar" style="height: 60%" data-value="Tourisme Artisanal"></div>
+                    <div class="bar" style="height: 40%" data-value="Infrastructures"></div>
+                </div>
+            </div>
+            <p style="text-align: center; margin-top: 20px;">Tlemcen s'affirme comme la destination culturelle majeure
+                de l'ouest algérien, bien que son potentiel reste sous-exploité en raison de la nécessité de digitaliser
+                davantage sa promotion.</p>
+        </div>
+    </section>
+
+    <section id="swot" class="container">
+        <div class="section-header">
+            <h2>Analyse SWOT</h2>
+            <p>Diagnostic stratégique pour le marketing territorial.</p>
+        </div>
+        <div class="swot-grid">
+            <div class="swot-item forces">
+                <h3>💪 Forces</h3>
+                <ul>
+                    <li>Richesse patrimoniale séculaire</li>
+                    <li>Diversité naturelle (montagne, grottes)</li>
+                    <li>Identité culturelle et religieuse forte</li>
+                </ul>
+            </div>
+            <div class="swot-item faiblesses">
+                <h3>📉 Faiblesses</h3>
+                <ul>
+                    <li>Manque de promotion digitale</li>
+                    <li>Infrastructures hôtelières limitées</li>
+                    <li>Signalétique touristique à améliorer</li>
+                </ul>
+            </div>
+            <div class="swot-item opportunites">
+                <h3>🚀 Opportunités</h3>
+                <ul>
+                    <li>Développement du tourisme interne</li>
+                    <li>Digitalisation du secteur (Social Media)</li>
+                    <li>Valorisation de l'artisanat local</li>
+                </ul>
+            </div>
+            <div class="swot-item menaces">
+                <h3>⚠️ Menaces</h3>
+                <ul>
+                    <li>Dégradation du patrimoine ancien</li>
+                    <li>Concurrence nationale (Oran, Alger)</li>
+                    <li>Impact environnemental non maîtrisé</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="history" style="background-color: var(--color-sand);">
+        <div class="container">
+            <div class="section-header">
+                <h2>Rappel Historique</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h4>Antiquité - Fondation</h4>
+                        <p>Origines romaines sous le nom de Pomaria, une cité agricole prospère.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h4>XIe Siècle - Almoravides</h4>
+                        <p>Naissance de la ville actuelle sous Youssef Ibn Tachfin, construction de la Grande Mosquée.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h4>XIIIe-XVe Siècle - Âge d'Or</h4>
+                        <p>Dynastie des Zianides. Tlemcen devient un centre intellectuel et commercial majeur du
+                            Maghreb.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h4>Période Contemporaine</h4>
+                        <p>Restauration du patrimoine et affirmation en tant que pôle universitaire et touristique.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="mobility" class="container">
+        <div class="section-header">
+            <h2>Mobilité & Accessibilité</h2>
+            <p>Comment rejoindre la cité impériale ?</p>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 40px;">
+            <div class="info-list">
+                <div class="card" style="padding: 20px; margin-bottom: 20px;">
+                    <h4>🚗 Accès Routier</h4>
+                    <p>Via l'Autoroute Est-Ouest (distance Oran : 1h30, Alger : 6h).</p>
+                </div>
+                <div class="card" style="padding: 20px; margin-bottom: 20px;">
+                    <h4>✈️ Aéroport International</h4>
+                    <p>Aéroport Messali Hadj, liaisons quotidiennes avec Alger et l'Europe (France, Espagne).</p>
+                </div>
+                <div class="card" style="padding: 20px;">
+                    <h4>🚆 Transport Ferroviaire</h4>
+                    <p>Ligne moderne reliant les principales villes du littoral.</p>
+                </div>
+            </div>
+            <div id="map"></div>
+        </div>
+    </section>
+
+    <section id="medina" style="background-color: var(--color-sand-light);">
+        <div class="container">
+            <div class="section-header">
+                <h2>Organisation de la Médina</h2>
+                <p>Le cœur battant de l'expérience authentique.</p>
+            </div>
+            <div style="display: flex; gap: 40px; align-items: center; flex-direction: row-reverse; flex-wrap: wrap;">
+                <div style="flex: 1; min-width: 300px;">
+                    <p>La médina de Tlemcen suit une structure traditionnelle centrée autour de la Grande Mosquée et du
+                        palais royal du Mechouar. Elle s'organise en quartiers spécialisés par métiers (souks des
+                        tissus, cuirs, orfèvres).</p>
+                    <br>
+                    <p><strong>Aujourd'hui :</strong> La médina joue un rôle crucial dans le tourisme culturel en
+                        offrant une immersion immédiate au visiteur. C'est un moteur pour l'économie locale et la
+                        préservation de l'artisanat traditionnel.</p>
+                </div>
+                <div style="flex: 1; min-width: 300px;">
+                    <img src="image/téléchargement.jpg" alt="Rues de la médina de Tlemcen"
+                        style="border-radius: 15px; box-shadow: var(--shadow-md);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="container">
+            <h3>Tlemcen - Valorisation Touristique</h3>
+            <p>Projet de Marketing Territorial © 2026</p>
+            <div style="margin-top: 20px; font-size: 0.8rem; opacity: 0.7;">
+                Réalisé à des fins académiques | Données statistiques simulées
+            </div>
+        </div>
+    </footer>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
